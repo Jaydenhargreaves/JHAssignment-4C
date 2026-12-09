@@ -1,0 +1,112 @@
+<svg
+  width="1440"
+  height="1053"
+  viewBox="0 0 1440 1053"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <defs>
+  <linearGradient
+    id="headphone-gradient"
+    x1="0"
+    y1="0"
+    x2="0"
+    y2="1"
+  >
+    <stop offset="0%" stop-color="#397A9B" />
+    <stop offset="48%" stop-color="#7B6DB0" />
+    <stop offset="100%" stop-color="#C96B32" />
+  </linearGradient>
+</defs>
+
+  <g class="headphones" clip-path="url(#headphone-clip)">
+
+    <!-- Background -->
+    <path class="background" d="M0 0H1440V1053H0Z" fill="#1A1A1A"/>
+
+    <!-- Headphone arch -->
+    <path
+      class="headphone-band"
+      d="M270 560C270 309 472 130 720 130C968 130 1170 309 1170 560H1091C1091 357 925 220 720 220C515 220 349 357 349 560H270Z"
+      fill="url(#headphone-gradient)"
+    />
+
+    <!-- Left ear cup -->
+    <g class="left-earcup" fill="url(#headphone-gradient)">
+      <path d="M245 559H349V868H244C228 868 217 856 217 840V586C217 571 229 559 245 559Z"/>
+      <path d="M202 607H200C195.029 607 191 611.029 191 616V811C191 815.971 195.029 820 200 820H202C206.971 820 211 815.971 211 811V616C211 611.029 206.971 607 202 607Z"/>
+      <path d="M378 559H364C359.029 559 355 563.029 355 568V859C355 863.971 359.029 868 364 868H378C382.971 868 387 863.971 387 859V568C387 563.029 382.971 559 378 559Z"/>
+    </g>
+
+    <!-- Right ear cup -->
+    <g class="right-earcup" fill="url(#headphone-gradient)">
+      <path d="M1091 559H1196C1212 559 1222 571 1222 587V836C1222 852 1210 863 1194 863H1091V559Z"/>
+      <path d="M1074 553H1061C1056.03 553 1052 557.029 1052 562V854C1052 858.971 1056.03 863 1061 863H1074C1078.97 863 1083 858.971 1083 854V562C1083 557.029 1078.97 553 1074 553Z"/>
+      <path d="M1239 601H1237C1232.03 601 1228 605.029 1228 610V806C1228 810.971 1232.03 815 1237 815H1239C1243.97 815 1248 810.971 1248 806V610C1248 605.029 1243.97 601 1239 601Z"/>
+    </g>
+
+    
+<!-- Left audio waveform -->
+<g class="waveform waveform-left"
+  fill="none"
+  stroke="url(#headphone-gradient)"
+  stroke-width="5"
+  stroke-linecap="round">
+  <path d="
+    M400 679V751
+    M417 662V768
+    M435 616V815
+    M452 664V767
+    M465 568V858
+    M481 612V815
+    M497 664V765
+    M513 663V764
+    M528 608V814
+    M544 564V853
+    M560 534V886
+    M577 563V853
+    M593 608V809
+    M610 656V759
+    M627 561V848
+    M644 605V804
+    M660 654V758
+    M677 653V758
+    M691 604V807
+    M707 537V846
+  "/>
+</g>
+
+
+<!-- Right audio waveform -->
+<g class="waveform waveform-right"
+  fill="none"
+  stroke="url(#headphone-gradient)"
+  stroke-width="5"
+  stroke-linecap="round">
+  <path d="
+    M720 527V881
+    M735 558V847
+    M751 604V802
+    M767 655V758
+    M783 655V758
+    M798 606V807
+    M815 562V850
+    M832 609V810
+    M849 654V759
+    M865 565V854
+    M882 536V887
+    M898 565V854
+    M914 610V810
+    M930 664V765
+    M946 665V766
+    M961 614V816
+    M977 570V858
+    M993 615V815
+    M1008 665V768
+    M1025 664V765
+    M1041 681V751
+  "/>
+</g>
+
+  </g>
+</svg>
