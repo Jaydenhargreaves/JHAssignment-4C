@@ -236,3 +236,9 @@
     background-position: 100% 50%;
   }
 }
+
+.resume-banner {
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+}
