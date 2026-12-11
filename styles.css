@@ -139,3 +139,100 @@
     transform: scale(1.08);
   }
 }
+
+/* ANIMATION CARDS */
+
+.animation-stage {
+  display: grid;
+  place-items: center;
+  inline-size: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: var(--bs-dark);
+  border-radius: 0.375rem;
+  isolation: isolate;
+  position: relative;
+}
+
+/* CLIP-PATH ANIMATION */
+
+.shape-one {
+  inline-size: 8rem;
+  aspect-ratio: 1;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  animation: morphShape 4s ease-in-out infinite;
+}
+
+@keyframes morphShape {
+  0%, 100% {
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    transform: rotate(0deg);
+  }
+
+  50% {
+    clip-path: polygon(50% 0%, 85% 25%, 100% 75%, 50% 100%, 0% 75%, 15% 25%);
+    transform: rotate(180deg);
+  }
+}
+
+/* FILTER ANIMATION */
+
+.shape-two {
+  inline-size: 8rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  cursor: pointer;
+  animation: pulseShape 3s ease-in-out infinite,
+             colorShape 3s ease-in-out infinite;
+}
+
+.shape-two:hover {
+  animation-name: none, colorShape;
+}
+
+@keyframes pulseShape {
+  0%, 100% {
+    transform: scale(0.8);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes colorShape {
+  0%, 100% {
+    filter: hue-rotate(0deg) brightness(100%);
+  }
+
+  50% {
+    filter: hue-rotate(90deg) brightness(150%);
+  }
+}
+
+/* ANIMATED GRADIENT BACKGROUND */
+
+.moving-background {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--bs-dark) 0%,
+    var(--bs-primary) 25%,
+    var(--bs-warning) 50%,
+    var(--bs-dark) 75%
+  );
+
+  background-size: 300% 300%;
+  animation: movingGradient 12s linear infinite alternate;
+}
+
+@keyframes movingGradient {
+  from {
+    background-position: 0% 50%;
+  }
+
+  to {
+    background-position: 100% 50%;
+  }
+}
