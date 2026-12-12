@@ -267,5 +267,5 @@
 }
 
 .hover-underline:hover::after {
-  width: 100%;
+  inline-size: 100%;
 }
