@@ -1,3 +1,5 @@
+@import "_contact-popover.css";
+
 .resume-banner1 {
     block-size: 450px;
     object-fit: cover;
