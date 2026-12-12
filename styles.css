@@ -3,9 +3,9 @@
 @import "_svg-project.css";
 
 .resume-banner1 {
-    block-size: 450px;
-    object-fit: cover;
-    object-position: center;
+  block-size: 450px;
+  object-fit: cover;
+  object-position: center;
 }
 
 .card-img-top {
@@ -14,9 +14,9 @@
 }
 
 .resume-banner {
-    height: 300px;
-    object-fit: cover;
-    object-position: center;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
 }
 
 .hover-accent {
@@ -24,7 +24,7 @@
 }
 
 .hover-accent:hover {
-  color: #d76808 !important; 
+  color: #d76808 !important;
 }
 
 .hover-underline {
@@ -33,7 +33,7 @@
 }
 
 .hover-underline::after {
-  content: '';
+  content: "";
   position: absolute;
   width: 0;
   height: 2px;

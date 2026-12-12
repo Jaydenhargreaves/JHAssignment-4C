@@ -1,170 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-      crossorigin="anonymous"
-    />
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-      crossorigin="anonymous"
-    ></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="styles.css" />
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css" />
+  <title>Svg animation</title>
 </head>
+
 <body class="bg-dark">
-    <nav class="navbar navbar-expand-lg bg-black sticky-top">
-        <div class="container-fluid">
-          <a class="navbar-brand  text-white hover-underline hover-accent" nav-link active aria-current="page" href="index.html"
-            >Jayden H</a
-          >
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNavAltMarkup"
-            aria-controls="navbarNavAltMarkup"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-            data-bs-theme="dark"
-          >
-            <span class="navbar-toggler-icon"></span>
+  <nav class="navbar navbar-expand-lg bg-black sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand  text-white hover-underline hover-accent" nav-link active aria-current="page"
+        href="index.html">Jayden H</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation" data-bs-theme="dark">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse fs-5" id="navbarNavAltMarkup">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link  text-white hover-underline hover-accent" href="resume.html">Resume</a>
+          <a class="nav-link  text-white hover-underline hover-accent" href="projects.html">Projects</a>
+          <button id="contactButton" class="btn btn-primary" type="button" popovertarget="contactPopover">
+            Contact
           </button>
-          <div class="collapse navbar-collapse fs-5" id="navbarNavAltMarkup">
-            <div class="navbar-nav ms-auto">
-              <a class="nav-link  text-white hover-underline hover-accent" href="resume.html">Resume</a>
-              <a class="nav-link  text-white hover-underline hover-accent" href="projects.html">Projects</a>
-              <button
-              id="contactButton"
-              class="btn btn-primary"
-              type="button"
-              popovertarget="contactPopover"
-            >
-              Contact
-            </button>
-            </div>
-          </div>
-        </div>
-      </nav>
-
-             <!-- Contact popover -->
-    <article id="contactPopover" popover>
-      <div class="card bg-secondary">
-        <img
-          class="contact-photo"
-          src="images/profile-picture-Jayden.JPEG"
-          alt="Photo of Jayden"
-        />
-
-        <div class="contact-info">
-          <button
-            class="close-button"
-            type="button"
-            popovertarget="contactPopover"
-            popovertargetaction="hide"
-            aria-label="Close contact popover"
-          >
-            &times;
-          </button>
-
-          <h2 class="text-white">Jayden H</h2>
-
-          <p class="text-white">Graphic Design Student</p>
-
-          <p class="contact-bio text-white">
-            I'm a creative graphic design student who enjoys creating designs
-            and connecting with people.
-          </p>
-
-          <p>
-            <a class="text-white hover-accent" href="mailto:jayden@example.com"> jayden@example.com </a>
-          </p>
-
-          <p>
-            <a class="text-white hover-accent" href="tel:+16045550123"> (604) 555-0123 </a>
-          </p>
         </div>
       </div>
-    </article>
-
-<section class="container my-4">
-  <div class="row justify-content-center text-center">
-    <div class="col-lg-8">
-      <h1 class="text-white display-4 fw-bold">Animated Headphone Illustration</h1>
-      <p class="text-white lead mt-3">
-        An exploration of SVG animation, movement, and CSS transitions.
-      </p>
     </div>
-  </div>
-</section>
+  </nav>
 
-<section class="container">
-    <svg
-          class="headphone-illustration"
-          viewBox="0 0 1440 1053"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <defs>
-            <linearGradient id="headphone-gradient" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#397A9B" />
-              <stop offset="48%" stop-color="#7B6DB0" />
-              <stop offset="100%" stop-color="#C96B32" />
-            </linearGradient>
-          </defs>
+  <!-- Contact popover -->
+  <article id="contactPopover" popover>
+    <div class="card bg-secondary">
+      <img class="contact-photo" src="images/profile-picture-Jayden.JPEG" alt="Photo of Jayden" />
 
-          <g class="headphones" clip-path="url(#headphone-clip)">
-            <!-- Background -->
-            <path class="background" d="M0 0H1440V1053H0Z" fill="#212529" />
+      <div class="contact-info">
+        <button class="close-button" type="button" popovertarget="contactPopover" popovertargetaction="hide"
+          aria-label="Close contact popover">
+          &times;
+        </button>
 
-            <!-- Headphone arch -->
-            <path
-              class="headphone-band"
-              d="M270 560C270 309 472 130 720 130C968 130 1170 309 1170 560H1091C1091 357 925 220 720 220C515 220 349 357 349 560H270Z"
-              fill="url(#headphone-gradient)"
-            />
+        <h2 class="text-white">Jayden H</h2>
 
-            <!-- Left ear cup -->
-            <g class="left-earcup" fill="url(#headphone-gradient)">
-              <path
-                d="M245 559H349V868H244C228 868 217 856 217 840V586C217 571 229 559 245 559Z"
-              />
-              <path
-                d="M202 607H200C195.029 607 191 611.029 191 616V811C191 815.971 195.029 820 200 820H202C206.971 820 211 815.971 211 811V616C211 611.029 206.971 607 202 607Z"
-              />
-              <path
-                d="M378 559H364C359.029 559 355 563.029 355 568V859C355 863.971 359.029 868 364 868H378C382.971 868 387 863.971 387 859V568C387 563.029 382.971 559 378 559Z"
-              />
-            </g>
+        <p class="text-white">Graphic Design Student</p>
 
-            <!-- Right ear cup -->
-            <g class="right-earcup" fill="url(#headphone-gradient)">
-              <path
-                d="M1091 559H1196C1212 559 1222 571 1222 587V836C1222 852 1210 863 1194 863H1091V559Z"
-              />
-              <path
-                d="M1074 553H1061C1056.03 553 1052 557.029 1052 562V854C1052 858.971 1056.03 863 1061 863H1074C1078.97 863 1083 858.971 1083 854V562C1083 557.029 1078.97 553 1074 553Z"
-              />
-              <path
-                d="M1239 601H1237C1232.03 601 1228 605.029 1228 610V806C1228 810.971 1232.03 815 1237 815H1239C1243.97 815 1248 810.971 1248 806V610C1248 605.029 1243.97 601 1239 601Z"
-              />
-            </g>
+        <p class="contact-bio text-white">
+          I'm a creative graphic design student who enjoys creating designs
+          and connecting with people.
+        </p>
 
-            <!-- Left audio waveform -->
-            <g
-              class="waveform waveform-left"
-              fill="none"
-              stroke="url(#headphone-gradient)"
-              stroke-width="5"
-              stroke-linecap="round"
-            >
-              <path
-                d="
+        <p>
+          <a class="text-white hover-accent" href="mailto:jayden@example.com"> jayden@example.com </a>
+        </p>
+
+        <p>
+          <a class="text-white hover-accent" href="tel:+16045550123"> (604) 555-0123 </a>
+        </p>
+      </div>
+    </div>
+  </article>
+
+  <section class="container my-4">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-8">
+        <h1 class="text-white display-4 fw-bold">Animated Headphone Illustration</h1>
+        <p class="text-white lead mt-3">
+          An exploration of SVG animation, movement, and CSS transitions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <svg class="headphone-illustration" viewBox="0 0 1440 1053" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="headphone-gradient" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#397A9B" />
+          <stop offset="48%" stop-color="#7B6DB0" />
+          <stop offset="100%" stop-color="#C96B32" />
+        </linearGradient>
+      </defs>
+
+      <g class="headphones" clip-path="url(#headphone-clip)">
+        <!-- Background -->
+        <path class="background" d="M0 0H1440V1053H0Z" fill="#212529" />
+
+        <!-- Headphone arch -->
+        <path class="headphone-band"
+          d="M270 560C270 309 472 130 720 130C968 130 1170 309 1170 560H1091C1091 357 925 220 720 220C515 220 349 357 349 560H270Z"
+          fill="url(#headphone-gradient)" />
+
+        <!-- Left ear cup -->
+        <g class="left-earcup" fill="url(#headphone-gradient)">
+          <path d="M245 559H349V868H244C228 868 217 856 217 840V586C217 571 229 559 245 559Z" />
+          <path
+            d="M202 607H200C195.029 607 191 611.029 191 616V811C191 815.971 195.029 820 200 820H202C206.971 820 211 815.971 211 811V616C211 611.029 206.971 607 202 607Z" />
+          <path
+            d="M378 559H364C359.029 559 355 563.029 355 568V859C355 863.971 359.029 868 364 868H378C382.971 868 387 863.971 387 859V568C387 563.029 382.971 559 378 559Z" />
+        </g>
+
+        <!-- Right ear cup -->
+        <g class="right-earcup" fill="url(#headphone-gradient)">
+          <path d="M1091 559H1196C1212 559 1222 571 1222 587V836C1222 852 1210 863 1194 863H1091V559Z" />
+          <path
+            d="M1074 553H1061C1056.03 553 1052 557.029 1052 562V854C1052 858.971 1056.03 863 1061 863H1074C1078.97 863 1083 858.971 1083 854V562C1083 557.029 1078.97 553 1074 553Z" />
+          <path
+            d="M1239 601H1237C1232.03 601 1228 605.029 1228 610V806C1228 810.971 1232.03 815 1237 815H1239C1243.97 815 1248 810.971 1248 806V610C1248 605.029 1243.97 601 1239 601Z" />
+        </g>
+
+        <!-- Left audio waveform -->
+        <g class="waveform waveform-left" fill="none" stroke="url(#headphone-gradient)" stroke-width="5"
+          stroke-linecap="round">
+          <path d="
     M400 679V751
     M417 662V768
     M435 616V815
@@ -185,20 +138,13 @@
     M677 653V758
     M691 604V807
     M707 537V846
-  "
-              />
-            </g>
+  " />
+        </g>
 
-            <!-- Right audio waveform -->
-            <g
-              class="waveform waveform-right"
-              fill="none"
-              stroke="url(#headphone-gradient)"
-              stroke-width="5"
-              stroke-linecap="round"
-            >
-              <path
-                d="
+        <!-- Right audio waveform -->
+        <g class="waveform waveform-right" fill="none" stroke="url(#headphone-gradient)" stroke-width="5"
+          stroke-linecap="round">
+          <path d="
     M720 527V881
     M735 558V847
     M751 604V802
@@ -220,36 +166,36 @@
     M1008 665V768
     M1025 664V765
     M1041 681V751
-  "
-              />
-            </g>
-          </g>
-        </svg>
-</section>
+  " />
+        </g>
+      </g>
+    </svg>
+  </section>
 </body>
 <footer class="bg-black py-4 d-flex flex-column b">
-    <div class="container text-center">
-      <nav class="mb-3 fs-5">
-        <a href="resume.html" class="text-white text-decoration-none mx-2 hover-accent">Resume</a>
-        <a href="projects.html" class="text-white text-decoration-none mx-2 hover-accent">Projects</a>
-        <a href="#" class="text-white text-decoration-none mx-2 hover-accent">Contact</a>
-      </nav>
+  <div class="container text-center">
+    <nav class="mb-3 fs-5">
+      <a href="resume.html" class="text-white text-decoration-none mx-2 hover-accent">Resume</a>
+      <a href="projects.html" class="text-white text-decoration-none mx-2 hover-accent">Projects</a>
+      <a href="#" class="text-white text-decoration-none mx-2 hover-accent">Contact</a>
+    </nav>
 
-      <div class="mb-3">
-        <a href="#" class="text-white mx-2 fs-3 hover-accent" aria-label="LinkedIn">
-          <i class="bi bi-linkedin"></i>
-        </a>
-        <a href="#" class="text-white mx-2 fs-3 hover-accent" aria-label="GitHub">
-          <i class="bi bi-github"></i>
-        </a>
-        <a href="#" class="text-white mx-2 fs-3 hover-accent" aria-label="instagram">
-          <i class="bi bi-instagram"></i>
-        </a>
-      </div>
-
-      <p class="mb-0 small text-white">
-        &copy; 2026 Jayden. All rights reserved.
-      </p>
+    <div class="mb-3">
+      <a href="#" class="text-white mx-2 fs-3 hover-accent" aria-label="LinkedIn">
+        <i class="bi bi-linkedin"></i>
+      </a>
+      <a href="#" class="text-white mx-2 fs-3 hover-accent" aria-label="GitHub">
+        <i class="bi bi-github"></i>
+      </a>
+      <a href="#" class="text-white mx-2 fs-3 hover-accent" aria-label="instagram">
+        <i class="bi bi-instagram"></i>
+      </a>
     </div>
-  </footer>
+
+    <p class="mb-0 small text-white">
+      &copy; 2026 Jayden. All rights reserved.
+    </p>
+  </div>
+</footer>
+
 </html>
