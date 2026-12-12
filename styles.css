@@ -1,8 +1,7 @@
-.hero-image {
-  width: 100%;
-  height: 600px;
-   object-fit: cover;
-   object-position: center;
+.resume-banner1 {
+    block-size: 450px;
+    object-fit: cover;
+    object-position: center;
 }
 
 .card-img-top {
@@ -270,4 +269,3 @@
 .hover-underline:hover::after {
   width: 100%;
 }
-
