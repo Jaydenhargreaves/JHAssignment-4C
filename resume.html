@@ -40,11 +40,58 @@
             <div class="navbar-nav ms-auto">
               <a class="nav-link  text-white hover-underline hover-accent" href="resume.html">Resume</a>
               <a class="nav-link  text-white hover-underline hover-accent" href="projects.html">Projects</a>
-              <button class="btn btn-primary" type="button">Contact</button>
+              <button
+              id="contactButton"
+              class="btn btn-primary"
+              type="button"
+              popovertarget="contactPopover"
+            >
+              Contact
+            </button>
             </div>
           </div>
         </div>
       </nav>
+
+      <!-- Contact popover -->
+    <article id="contactPopover" popover>
+      <div class="card bg-secondary">
+        <img
+          class="contact-photo"
+          src="images/profile-picture-Jayden.JPEG"
+          alt="Photo of Jayden"
+        />
+
+        <div class="contact-info">
+          <button
+            class="close-button"
+            type="button"
+            popovertarget="contactPopover"
+            popovertargetaction="hide"
+            aria-label="Close contact popover"
+          >
+            &times;
+          </button>
+
+          <h2 class="text-white">Jayden H</h2>
+
+          <p class="text-white">Graphic Design Student</p>
+
+          <p class="contact-bio text-white">
+            I'm a creative graphic design student who enjoys creating designs
+            and connecting with people.
+          </p>
+
+          <p>
+            <a class="text-white hover-accent" href="mailto:jayden@example.com"> jayden@example.com </a>
+          </p>
+
+          <p>
+            <a class="text-white hover-accent" href="tel:+16045550123"> (604) 555-0123 </a>
+          </p>
+        </div>
+      </div>
+    </article>
 
 <main class="container-fluid bg-secondary text-white px-3 py-3">
   <div class="mb-4">
